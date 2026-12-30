@@ -2,6 +2,8 @@
 
 物流管理专业课程设计作业。MySQL + Python + Streamlit 做一个小的仓库管理系统，覆盖入库、出库、库存查询、统计图表和角色权限。
 
+在线演示：https://warehouse-demo.streamlit.app/ （账号 admin / admin123）
+
 ## 两个入口
 
 | 文件 | 用途 | 数据库 |
