@@ -1,0 +1,5 @@
+# 本地配置和缓存，不要提交
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.DS_Store
