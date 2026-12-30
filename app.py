@@ -154,7 +154,7 @@ def page_overview():
     k1, k2, k3, k4 = st.columns(4)
     total_goods = query("SELECT COUNT(*) AS n FROM goods").iloc[0]["n"]
     total_wh = query("SELECT COUNT(*) AS n FROM warehouse WHERE status='启用'").iloc[0]["n"]
-    stock = query("SELECT IFNULL(SUM(qty),0) AS q, IFNULL(SUM(qty*price),0) AS m FROM v_stock").iloc[0]
+    stock = query("SELECT IFNULL(SUM(qty),0) AS q, IFNULL(SUM(amount),0) AS m FROM v_stock").iloc[0]
     warn = query("SELECT COUNT(*) AS n FROM v_stock_warn").iloc[0]["n"]
     k1.metric("在管货物品种", f"{total_goods}")
     k2.metric("启用仓库", f"{total_wh}")

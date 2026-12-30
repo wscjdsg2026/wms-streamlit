@@ -87,6 +87,15 @@ exec(compile(_src, "app.py", "exec"), _ns)
 _ns["get_conn"] = _Conn
 
 _main = _ns["main"]
+_login = _ns["login_box"]
+
+
+def login_box_demo():
+    _login()
+    st.caption("演示数据是 SQLite 快照，页面和逻辑跟 MySQL 版一模一样。")
+
+
+_ns["login_box"] = login_box_demo
 
 
 def main_demo():
